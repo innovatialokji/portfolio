@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section
       id="top"
-      className="relative flex min-h-screen items-center overflow-hidden bg-[#0B1120] px-6 pt-24 text-white"
+      className="relative overflow-hidden bg-[#0B1120] px-6 pb-16 pt-28 text-white md:flex md:min-h-screen md:items-center md:pt-24"
     >
       {/* Background Glow */}
       <div className="pointer-events-none absolute inset-0">
@@ -18,48 +18,30 @@ export default function Hero() {
         <div className="max-w-4xl">
 
           {/* Small Intro */}
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="mb-5 text-sm font-semibold uppercase tracking-[0.3em] text-blue-400"
-          >
+          <p className="mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-blue-400 sm:tracking-[0.3em]">
             B.Tech CSE Student • AI • Robotics • IoT
-          </motion.p>
+          </p>
 
           {/* Main Heading */}
-          <motion.h1
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-5xl font-bold leading-tight tracking-tight sm:text-6xl md:text-7xl"
-          >
+          <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-6xl md:text-7xl">
             Building Technology.
             <br />
             <span className="text-blue-500">
               Creating Impact.
             </span>
-          </motion.h1>
+          </h1>
 
           {/* Description */}
-          <motion.p
-            initial={{ opacity: 0, y: 25 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.2 }}
-            className="mt-7 max-w-2xl text-lg leading-8 text-gray-400 md:text-xl"
-          >
+          <p className="mt-6 max-w-2xl text-base leading-7 text-gray-400 sm:text-lg sm:leading-8 md:text-xl">
             I&apos;m Alok Mishra, a B.Tech Computer Science & Engineering
             student passionate about Artificial Intelligence, Robotics,
             IoT, software development, and technology-driven innovation.
-          </motion.p>
+          </p>
 
           {/* Buttons */}
-          <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.3 }}
-            className="mt-9 flex flex-wrap gap-4"
-          >
+          
+          {/* Buttons */}
+          <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="#projects"
               className="rounded-xl bg-blue-600 px-6 py-3.5 font-semibold text-white transition hover:-translate-y-1 hover:bg-blue-500"
@@ -73,15 +55,19 @@ export default function Hero() {
             >
               Let&apos;s Connect
             </a>
-          </motion.div>
+
+            <a
+              href="/Alok-Mishra-Resume.pdf"
+              download="Alok-Mishra-Resume.pdf"
+              className="rounded-xl border border-blue-500/50 bg-blue-500/10 px-6 py-3.5 font-semibold text-blue-300 transition hover:-translate-y-1 hover:border-blue-400 hover:bg-blue-500/20"
+            >
+              ↓ Download Resume
+            </a>
+          </div>
+
 
           {/* Bottom Stats */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.5 }}
-            className="mt-16 flex flex-wrap gap-10 border-t border-white/10 pt-8"
-          >
+          <div className="mt-12 flex flex-wrap gap-x-8 gap-y-6 border-t border-white/10 pt-7 sm:gap-10">
             <div>
               <p className="text-2xl font-bold text-white">AI</p>
               <p className="mt-1 text-sm text-gray-500">
@@ -97,12 +83,14 @@ export default function Hero() {
             </div>
 
             <div>
-              <p className="text-2xl font-bold text-white">Robotics</p>
+              <p className="text-2xl font-bold text-white">
+                Robotics
+              </p>
               <p className="mt-1 text-sm text-gray-500">
                 Hardware & Automation
               </p>
             </div>
-          </motion.div>
+          </div>
 
         </div>
       </div>
