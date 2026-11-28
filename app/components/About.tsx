@@ -37,13 +37,7 @@ export default function About() {
       <div className="relative mx-auto max-w-6xl">
 
         {/* Section Heading */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7 }}
-          className="mb-16 text-center"
-        >
+        <div className="mb-16 text-center">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-blue-400">
             Get to know me
           </p>
@@ -51,18 +45,13 @@ export default function About() {
           <h2 className="text-4xl font-bold tracking-tight md:text-5xl">
             About <span className="text-blue-500">Me</span>
           </h2>
-        </motion.div>
+        </div>
 
         {/* Main Content */}
         <div className="grid items-center gap-14 md:grid-cols-2">
 
           {/* Introduction */}
-          <motion.div
-            initial={{ opacity: 0, x: -40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-          >
+          <div>
             <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-blue-400">
               B.Tech CSE • Technology • Innovation
             </p>
@@ -72,7 +61,9 @@ export default function About() {
               <br />
               Teaching AI.
               <br />
-              <span className="text-blue-500">Creating Impact.</span>
+              <span className="text-blue-500">
+                Creating Impact.
+              </span>
             </h3>
 
             <p className="mb-5 text-lg leading-8 text-gray-400">
@@ -87,18 +78,15 @@ export default function About() {
               helping students understand Artificial Intelligence through
               simple, practical, and real-world examples.
             </p>
-          </motion.div>
+          </div>
 
           {/* Highlight Cards */}
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            {highlights.map((item, index) => (
+            {highlights.map((item) => (
               <motion.div
                 key={item.title}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
                 whileHover={{ y: -6 }}
+                transition={{ duration: 0.2 }}
                 className="rounded-2xl border border-white/10 bg-[#111827]/80 p-6 backdrop-blur-sm transition hover:border-blue-500/50"
               >
                 <h4 className="mb-3 text-xl font-bold text-white">

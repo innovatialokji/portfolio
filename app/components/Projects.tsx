@@ -56,13 +56,7 @@ export default function Projects() {
       <div className="relative mx-auto max-w-6xl">
 
         {/* Heading */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7 }}
-          className="mb-16 text-center"
-        >
+        <div className="mb-16 text-center">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-blue-400">
             What I Build
           </p>
@@ -75,23 +69,17 @@ export default function Projects() {
             A selection of projects where I explore technology, solve
             practical problems, and turn ideas into working systems.
           </p>
-        </motion.div>
+        </div>
 
         {/* Project Grid */}
         <div className="grid gap-7 md:grid-cols-2">
-          {projects.map((project, index) => (
+          {projects.map((project) => (
             <motion.article
               key={project.title}
-              initial={{ opacity: 0, y: 45 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{
-                duration: 0.6,
-                delay: index * 0.1,
-              }}
               whileHover={{
                 y: -8,
               }}
+              transition={{ duration: 0.2 }}
               className="group rounded-2xl border border-white/10 bg-[#111827]/80 p-8 backdrop-blur-sm transition-all duration-300 hover:border-blue-500/50 hover:shadow-[0_0_35px_rgba(59,130,246,0.12)]"
             >
               {/* Category */}

@@ -56,13 +56,7 @@ export default function Experience() {
       <div className="relative mx-auto max-w-5xl">
 
         {/* Heading */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7 }}
-          className="mb-20 text-center"
-        >
+        <div className="mb-20 text-center">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-blue-400">
             My Journey
           </p>
@@ -70,7 +64,7 @@ export default function Experience() {
           <h2 className="text-4xl font-bold md:text-5xl">
             Experience <span className="text-blue-500">& Impact</span>
           </h2>
-        </motion.div>
+        </div>
 
         {/* Timeline */}
         <div className="relative">
@@ -80,21 +74,8 @@ export default function Experience() {
 
           <div className="space-y-12">
             {experiences.map((experience, index) => (
-              <motion.div
+              <div
                 key={experience.role}
-                initial={{
-                  opacity: 0,
-                  x: index % 2 === 0 ? -40 : 40,
-                }}
-                whileInView={{
-                  opacity: 1,
-                  x: 0,
-                }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{
-                  duration: 0.7,
-                  delay: index * 0.1,
-                }}
                 className={`relative flex md:items-center ${
                   index % 2 === 0
                     ? "md:justify-start"
@@ -104,9 +85,14 @@ export default function Experience() {
 
                 {/* Timeline Dot */}
                 <motion.div
-                  whileInView={{ scale: [0.5, 1.2, 1] }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5 }}
+                  animate={{
+                    scale: [1, 1.15, 1],
+                  }}
+                  transition={{
+                    duration: 2,
+                    repeat: Infinity,
+                    delay: index * 0.2,
+                  }}
                   className="absolute left-0 z-10 h-5 w-5 rounded-full border-4 border-[#0B1120] bg-blue-500 shadow-[0_0_20px_rgba(59,130,246,0.6)] md:left-1/2 md:-translate-x-1/2"
                 />
 
@@ -135,7 +121,8 @@ export default function Experience() {
                     {experience.description}
                   </p>
                 </motion.div>
-              </motion.div>
+
+              </div>
             ))}
           </div>
         </div>

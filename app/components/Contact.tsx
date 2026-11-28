@@ -25,13 +25,7 @@ export default function Contact() {
       <div className="relative mx-auto max-w-6xl">
 
         {/* Heading */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7 }}
-          className="mb-16 text-center"
-        >
+        <div className="mb-16 text-center">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-blue-400">
             Let&apos;s Connect
           </p>
@@ -44,17 +38,12 @@ export default function Contact() {
             Have an idea, opportunity, or simply want to connect?
             I&apos;d love to hear from you.
           </p>
-        </motion.div>
+        </div>
 
         <div className="grid gap-10 md:grid-cols-2">
 
           {/* Left Side */}
-          <motion.div
-            initial={{ opacity: 0, x: -40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-          >
+          <div>
             <div className="rounded-2xl border border-white/10 bg-[#111827]/70 p-8 backdrop-blur-sm">
 
               <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-blue-400">
@@ -79,7 +68,7 @@ export default function Contact() {
 
                 <a
                   href="mailto:innovativealok3@gmail.com"
-                  className="text-lg text-gray-200 transition hover:text-blue-400"
+                  className="break-all text-lg text-gray-200 transition hover:text-blue-400"
                 >
                   innovativealok3@gmail.com
                 </a>
@@ -128,15 +117,10 @@ export default function Contact() {
               </div>
 
             </div>
-          </motion.div>
+          </div>
 
           {/* Contact Form */}
-          <motion.div
-            initial={{ opacity: 0, x: 40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7, delay: 0.1 }}
-          >
+          <div>
             <div className="rounded-2xl border border-white/10 bg-[#111827]/80 p-8 shadow-2xl backdrop-blur-sm">
 
               <form className="space-y-6">
@@ -205,7 +189,7 @@ export default function Contact() {
               </form>
 
             </div>
-          </motion.div>
+          </div>
 
         </div>
       </div>
