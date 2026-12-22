@@ -1,8 +1,23 @@
+
 "use client";
 
 import { motion } from "framer-motion";
 
 const projects = [
+  {
+    category: "AI • Full Stack • CRM",
+    title: "NextLead AI – Intelligent CRM Lead Management",
+    description:
+      "An AI-powered CRM lead management system that transforms messy CSV files into clean, structured, CRM-ready lead data using Google Gemini. Features intelligent data mapping, validation, batch processing, analytics, search, filtering, and CSV export.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Express.js",
+      "Google Gemini",
+      "Zod",
+      "Docker",
+    ],
+  },
   {
     category: "Robotics • Arduino",
     title: "Automatic Fire Extinguisher Robot",
@@ -54,7 +69,6 @@ export default function Projects() {
       />
 
       <div className="relative mx-auto max-w-6xl">
-
         {/* Heading */}
         <div className="mb-16 text-center">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-blue-400">
@@ -73,13 +87,19 @@ export default function Projects() {
 
         {/* Project Grid */}
         <div className="grid gap-7 md:grid-cols-2">
-          {projects.map((project) => (
+          {projects.map((project, index) => (
             <motion.article
               key={project.title}
+              initial={{ opacity: 0, y: 25 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{
+                duration: 0.5,
+                delay: (index % 2) * 0.1,
+              }}
               whileHover={{
                 y: -8,
               }}
-              transition={{ duration: 0.2 }}
               className="group rounded-2xl border border-white/10 bg-[#111827]/80 p-8 backdrop-blur-sm transition-all duration-300 hover:border-blue-500/50 hover:shadow-[0_0_35px_rgba(59,130,246,0.12)]"
             >
               {/* Category */}
@@ -109,7 +129,7 @@ export default function Projects() {
                 ))}
               </div>
 
-              {/* Future Links */}
+              {/* Project Links */}
               <div className="mt-7 flex gap-5 text-sm font-semibold">
                 <a
                   href="#"
@@ -128,7 +148,6 @@ export default function Projects() {
             </motion.article>
           ))}
         </div>
-
       </div>
     </section>
   );
